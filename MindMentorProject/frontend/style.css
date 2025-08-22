@@ -1,0 +1,30 @@
+/* Custom styles for the Mind Mentor Edubot */
+
+/* Ensure the Inter font is applied */
+body {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Hide the scrollbar for the textarea but keep it scrollable */
+textarea::-webkit-scrollbar {
+    width: 0px;
+    background: transparent; /* make scrollbar transparent */
+}
+
+textarea {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Basic styling for the custom modal */
+#custom-modal {
+    transition: opacity 0.3s ease-in-out;
+}
+
+/* Placeholder styling */
+textarea::placeholder {
+    color: #808080;
+}
+textarea:focus::placeholder {
+    color: transparent; /* Hide placeholder on focus */
+}
